@@ -1,0 +1,38 @@
+# إعادة تصميم مسار عمل الفريق بالذكاء الاصطناعي وقياس المكاسب
+
+> يقيس الفريق مسار عمل متكرر قبل أن يغيّره، ويسند كل خطوة إلى شخص أو مساعد أو وكيل أو قاعدة مع تحققها، ويجرّب التصميم الجديد مرتين، ثم يقرر بالأرقام أن يتوسع أو يعدّل أو يوقف. مقرر من أكاديمية سدايا، الرمز USE-FLU-301، الإصدار 2027.1.0، بالعربية.
+
+كل شريحة عنوان مثل "#### [day1#slide-id] العنوان": استشهد بالشرائح بهذا المعرّف، وكل استشهاد رابط (slides/day1.html#slide-id). هذه الملفات هي ما يراه المشارك: لا ملاحظات المدرّب فيها ولا مفاتيح الإجابة.
+
+## المقرر
+
+- [صفحة المقرر](https://sdaiaacademy.github.io/use-flu-301/index.md): نظرة عامة ونواتج التعلم والجدول والمختبرات؛ الصفحة نفسها https://sdaiaacademy.github.io/use-flu-301/index.html
+- [المقرر كاملًا](https://sdaiaacademy.github.io/use-flu-301/llms-full.txt): كل وحدة وجلسة وشريحة في ملف واحد، نحو 16,331 من الوحدات النصية
+- [أسئلة التدريب](https://sdaiaacademy.github.io/use-flu-301/practice.html): أسئلة تختبر بها نفسك، مع تعليل بعد كل إجابة
+
+## الشرائح
+
+- [ورشة العمل 1: الانطلاقة: اختيار مسار العمل وقياسه ورسمه](https://sdaiaacademy.github.io/use-flu-301/slides/w1.md): الأسبوع 1: موجز المشروع، وخط الأساس، وخريطة الإجراءات؛ الجلسات: اختيار مسار العمل وقياس خط الأساس، رسم مسار العمل وتقسيمه؛ الصفحة: https://sdaiaacademy.github.io/use-flu-301/slides/w1.html؛ نحو 5,148 من الوحدات النصية
+- [ورشة العمل 2: بطاقة التفويض وتصميم التشغيل التجريبي](https://sdaiaacademy.github.io/use-flu-301/slides/w2.md): الأسبوع 2: من يؤدي كل خطوة وكيف تُفحص، ثم تشغيلان بتعديل واحد بينهما؛ الجلسات: تصميم بطاقة التفويض والتحقق، تصميم التشغيل التجريبي وتشغيله؛ الصفحة: https://sdaiaacademy.github.io/use-flu-301/slides/w2.html؛ نحو 3,899 من الوحدات النصية
+- [مراجعة الموجّه 1: بطاقة التفويض قبل التشغيل](https://sdaiaacademy.github.io/use-flu-301/slides/r1.md): نهاية الأسبوع 2: تُقبل البطاقة أو تُعاد قبل أي تشغيل تجريبي؛ الصفحة: https://sdaiaacademy.github.io/use-flu-301/slides/r1.html؛ نحو 1,218 من الوحدات النصية
+- [مراجعة الموجّه 2: التشغيل الأول والتعديل الواحد](https://sdaiaacademy.github.io/use-flu-301/slides/r2.md): الأسبوع 3: ماذا قال السجل، وما التعديل الوحيد قبل التشغيل الثاني؛ الصفحة: https://sdaiaacademy.github.io/use-flu-301/slides/r2.html؛ نحو 1,268 من الوحدات النصية
+- [ورشة العمل 3: النتائج والقرار وخطة الثلاثين يومًا](https://sdaiaacademy.github.io/use-flu-301/slides/w3.md): الأسبوع 4: من سجلات التشغيل إلى قرار يُدافع عنه؛ الجلسات: القرار والاستدامة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-301/slides/w3.html؛ نحو 2,823 من الوحدات النصية
+- [المناقشة الختامية: المناقشة أمام اللجنة](https://sdaiaacademy.github.io/use-flu-301/slides/capstone.md): الأسبوع 5: عرض الفريق عشر دقائق، ثم خمس عشرة دقيقة من أسئلة اللجنة، فيها سؤال لكل عضو؛ الصفحة: https://sdaiaacademy.github.io/use-flu-301/slides/capstone.html؛ نحو 1,371 من الوحدات النصية
+
+## المختبرات
+
+- [المختبر 1.1: المقاييس وعشر حالات لخط الأساس](https://sdaiaacademy.github.io/use-flu-301/labs/W1_1_baseline.md): ورشة العمل 1، الجلسة 1، 72 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-301/labs/W1_1_baseline.html
+- [المختبر 1.2: ارسم المسار وصنّف بياناته](https://sdaiaacademy.github.io/use-flu-301/labs/W1_2_map.md): ورشة العمل 1، الجلسة 2، 72 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-301/labs/W1_2_map.html
+- [المختبر 2.1: راجع بطاقة التفويض وأعد كتابتها](https://sdaiaacademy.github.io/use-flu-301/labs/W2_1_card.md): ورشة العمل 2، الجلسة 1، 72 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-301/labs/W2_1_card.html
+- [المختبر 2.2: تشغيلان بتعديل واحد بينهما](https://sdaiaacademy.github.io/use-flu-301/labs/W2_2_pilot.md): ورشة العمل 2، الجلسة 2، 72 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-301/labs/W2_2_pilot.html
+- [المختبر 3.1: ورقة النتائج والمذكرة](https://sdaiaacademy.github.io/use-flu-301/labs/W3_1_results_memo.md): ورشة العمل 3، الجلسة 1، 72 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-301/labs/W3_1_results_memo.html
+
+## ملفات السياق
+
+- [context/course.md](https://sdaiaacademy.github.io/use-flu-301/context/course.md): المقرر كاملًا، لمساعد يقبل ملفًا مرفقًا، نحو 16,331 من الوحدات النصية
+- [context/w1.md](https://sdaiaacademy.github.io/use-flu-301/context/w1.md): ورشة العمل 1، نحو 5,148 من الوحدات النصية
+- [context/w2.md](https://sdaiaacademy.github.io/use-flu-301/context/w2.md): ورشة العمل 2، نحو 3,899 من الوحدات النصية
+- [context/r1.md](https://sdaiaacademy.github.io/use-flu-301/context/r1.md): مراجعة الموجّه 1، نحو 1,218 من الوحدات النصية
+- [context/r2.md](https://sdaiaacademy.github.io/use-flu-301/context/r2.md): مراجعة الموجّه 2، نحو 1,268 من الوحدات النصية
+- [context/w3.md](https://sdaiaacademy.github.io/use-flu-301/context/w3.md): ورشة العمل 3، نحو 2,823 من الوحدات النصية
+- [context/capstone.md](https://sdaiaacademy.github.io/use-flu-301/context/capstone.md): المناقشة الختامية، نحو 1,371 من الوحدات النصية
